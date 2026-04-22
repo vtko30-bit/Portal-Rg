@@ -1,0 +1,40 @@
+{
+  "name": "Portal Rg",
+  "short_name": "PortalRg",
+  "description": "Portal de accesos directos a tus aplicaciones.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e2e7f0",
+  "theme_color": "#e2e7f0",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon-rg.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-rg.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "label": "Vista principal de Portal Rg en escritorio",
+      "form_factor": "wide"
+    },
+    {
+      "src": "./screenshot-mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "label": "Vista principal de Portal Rg en movil"
+    }
+  ]
+}
